@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Abide SOAP Journal</title>
+  <meta name="description" content="Privacy Policy for Abide SOAP Journal, a Pencil-first SOAP journaling app for iPad.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --amber: #e6a463;
+      --amber-dim: rgba(230,164,99,0.12);
+      --amber-border: rgba(230,164,99,0.28);
+      --bg: #19140f;
+      --surface: #221b15;
+      --surface2: #2a221a;
+      --border: rgba(255,255,255,0.08);
+      --text: #f3ece3;
+      --muted: #ad9d8c;
+      --font: 'Inter', sans-serif;
+      --serif: 'Newsreader', serif;
+      --radius-md: 10px;
+      --radius-lg: 16px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 0 1rem;
+    }
+    header {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 3rem 0 2rem;
+      border-bottom: 1px solid var(--border);
+    }
+    header a {
+      color: var(--amber);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    header a:hover { text-decoration: underline; }
+    header h1 {
+      font-family: var(--serif);
+      font-size: 2rem;
+      font-weight: 700;
+      margin-top: 1.5rem;
+      letter-spacing: -0.01em;
+    }
+    header p {
+      color: var(--muted);
+      margin-top: 0.5rem;
+      font-size: 0.95rem;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 3rem 0 6rem;
+    }
+    section {
+      margin-bottom: 2.5rem;
+    }
+    h2 {
+      font-family: var(--serif);
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+      color: var(--text);
+    }
+    p {
+      color: var(--muted);
+      font-size: 0.975rem;
+      margin-bottom: 0.75rem;
+    }
+    ul { color: var(--muted); font-size: 0.975rem; margin: 0 0 0.75rem 1.25rem; }
+    li { margin-bottom: 0.35rem; }
+    .callout {
+      background: var(--amber-dim);
+      border: 1px solid var(--amber-border);
+      border-radius: var(--radius-md);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+    .callout p {
+      color: var(--text);
+      margin: 0;
+      font-weight: 500;
+    }
+    footer {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2rem 0;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    a { color: var(--amber); }
+  </style>
+</head>
+<body>
+
+<header>
+  <a href="index.html">← Abide SOAP Journal</a>
+  <h1>Privacy Policy</h1>
+  <p>Last updated: June 17, 2026</p>
+</header>
+
+<main>
+
+  <div class="callout">
+    <p>Abide SOAP Journal stores your journal entirely on your iPad. We don't run any servers, don't collect your journal content, and don't include analytics or advertising trackers of any kind.</p>
+  </div>
+
+  <section>
+    <h2>What data we collect</h2>
+    <p>None of your journal content ever leaves your device. Abide does not require an account, does not have a backend server, and the developer cannot see your entries, handwriting, photos, or any other content you create in the app.</p>
+  </section>
+
+  <section>
+    <h2>What's stored, and where</h2>
+    <ul>
+      <li><strong>Journal entries:</strong> your Scripture, Observation, Application, and Prayer text and ink, saved locally on your iPad using Apple's on-device storage (SwiftData).</li>
+      <li><strong>Handwriting recognition:</strong> Apple's on-device Vision framework recognizes text from your handwritten entries so you can search your journal later. This recognition happens entirely on your iPad — nothing is uploaded.</li>
+      <li><strong>Photos:</strong> if you attach a photo to an entry, it's saved in the app's local storage on your iPad, never uploaded.</li>
+      <li><strong>Display name:</strong> an optional name you enter for personalized greetings, stored locally via iOS UserDefaults.</li>
+      <li><strong>Preferences:</strong> appearance theme, layout choice, translation choice, and reminder settings, stored locally via iOS UserDefaults.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>iCloud</h2>
+    <p>Abide does not currently sync your journal to iCloud. iCloud sync is planned for a future update; when shipped, it will use Apple's CloudKit private database, meaning your data would sync only between your own devices and remain inaccessible to the developer.</p>
+  </section>
+
+  <section>
+    <h2>Scripture text</h2>
+    <p>The KJV and WEB Bible translations are bundled inside the app and work fully offline — looking up a passage never requires a network request. A future update may offer the ESV translation via an online API using your own API key, which would be stored securely in the iOS Keychain; this is not active in the current version.</p>
+  </section>
+
+  <section>
+    <h2>Notifications</h2>
+    <p>If you enable a daily reminder, it is scheduled entirely on your device using iOS local notifications. No notification data is sent to or processed by any server.</p>
+  </section>
+
+  <section>
+    <h2>Network access</h2>
+    <p>The current version of Abide makes no network requests. All Scripture lookup, handwriting recognition, and storage happen entirely on-device.</p>
+  </section>
+
+  <section>
+    <h2>Third-party SDKs and analytics</h2>
+    <p>Abide contains no third-party analytics, crash reporting SDKs, advertising frameworks, or tracking libraries.</p>
+  </section>
+
+  <section>
+    <h2>Children's privacy</h2>
+    <p>Abide does not knowingly collect data from anyone, including children, because the app does not collect personal data from any user.</p>
+  </section>
+
+  <section>
+    <h2>Your control over your data</h2>
+    <p>You can delete any entry, or all entries, at any time from within the app. Deleting the app removes all locally stored journal data from your device.</p>
+  </section>
+
+  <section>
+    <h2>Changes to this policy</h2>
+    <p>If we ever change our privacy practices, we will update this page and the "Last updated" date above.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Questions? Reach us at <a href="mailto:raulmartinez.code@gmail.com">raulmartinez.code@gmail.com</a>.</p>
+  </section>
+
+</main>
+
+<footer>
+  &copy; 2026 Raul Martinez &mdash; <a href="index.html">Abide SOAP Journal</a>
+</footer>
+
+</body>
+</html>
